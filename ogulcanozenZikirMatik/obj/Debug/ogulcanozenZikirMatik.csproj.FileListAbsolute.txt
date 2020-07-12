@@ -1,0 +1,10 @@
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.csprojAssemblyReference.cache
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.Form1.resources
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.Properties.Resources.resources
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.csproj.GenerateResource.cache
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.csproj.CoreCompileInputs.cache
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\bin\Debug\ogulcanozenZikirMatik.exe.config
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\bin\Debug\ogulcanozenZikirMatik.exe
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\bin\Debug\ogulcanozenZikirMatik.pdb
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.exe
+C:\Users\OgulcanOzen.Com\source\repos\ogulcanozenZikirMatik\ogulcanozenZikirMatik\obj\Debug\ogulcanozenZikirMatik.pdb
